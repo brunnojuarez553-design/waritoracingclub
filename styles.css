@@ -58,3 +58,5 @@
 
 /* WRC about section — real workshop photography */
 .about-section{position:relative;isolation:isolate;background:linear-gradient(90deg,rgba(9,10,11,.80),rgba(9,10,11,.91) 65%,rgba(9,10,11,.94)),linear-gradient(0deg,#090a0b,transparent 20%,transparent 80%,#090a0b),url('https://res.cloudinary.com/dvvuwigmy/image/upload/v1796331736/IMG_3723_pmybkx.jpg') center/cover no-repeat}.about-section .about-photo{background:linear-gradient(0deg,#090a0b66,transparent 45%),url('https://res.cloudinary.com/dvvuwigmy/image/upload/v1796331736/IMG_3723_pmybkx.jpg') center/cover no-repeat}.about-section .about-copy{position:relative}.about-section .about-copy>p{color:#d0d2d3}@media(max-width:900px){.about-section{background-position:center}.about-section .about-photo{background-position:center}}
+
+.wrc-history-banner{background:linear-gradient(90deg,#090a0be8,#090a0b65),url('https://res.cloudinary.com/dvvuwigmy/image/upload/v1796331736/IMG_3723_pmybkx.jpg') center/cover no-repeat}.history-photo{background:linear-gradient(0deg,#090a0b66,transparent 45%),url('https://res.cloudinary.com/dvvuwigmy/image/upload/v1796331736/IMG_3723_pmybkx.jpg') center/cover no-repeat}
