@@ -113,3 +113,6 @@ html{scroll-padding-top:76px}body{min-width:0} .wrap{width:calc(100% - 32px);max
 }
 @media(max-width:360px){.wrap{width:calc(100% - 24px)}.services-list .service-row{padding:10px;min-height:155px}.services-list .service-main strong{font-size:22px}.hero-actions .btn{font-size:9px}.contact-row{flex-wrap:wrap}.contact-row>a{max-width:100%}.footer-main{gap:20px 10px}}
 @media(max-width:760px) and (prefers-reduced-motion:reduce){.reveal{transform:none}}
+
+/* Premium lateral scroll reveals */
+.reveal.reveal-left,.reveal.reveal-right{opacity:0;transform:translate3d(var(--reveal-x),0,0);transition:opacity .85s cubic-bezier(.22,1,.36,1),transform 1.05s cubic-bezier(.22,1,.36,1)}.reveal-left{--reveal-x:-34px}.reveal-right{--reveal-x:34px}.reveal.reveal-left.is-visible,.reveal.reveal-right.is-visible{opacity:1;transform:none}html{overflow-x:clip}@media(max-width:760px){.reveal-left{--reveal-x:-16px}.reveal-right{--reveal-x:16px}.reveal.reveal-left,.reveal.reveal-right{transition-duration:.75s,.9s}}@media(prefers-reduced-motion:reduce){.reveal.reveal-left,.reveal.reveal-right{opacity:1;transform:none;transition:none}}
