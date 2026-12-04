@@ -84,3 +84,16 @@
 #contacto .contact-panel{background:rgba(15,17,19,.86);backdrop-filter:blur(8px)}
 #talleres.wrc-pro{background:linear-gradient(90deg,rgba(9,10,11,.92),rgba(9,10,11,.63)),linear-gradient(0deg,#090a0b,transparent 20%,transparent 80%,#090a0b),url('https://res.cloudinary.com/dvvuwigmy/image/upload/f_auto,q_auto,w_1920,c_limit/v1796331728/IMG_3706_wycvis.jpg') center/cover no-repeat}
 @media(max-width:700px){#contacto.contact::before{background-position:60% center;background-image:linear-gradient(90deg,#090a0bd9,#090a0ba8),linear-gradient(0deg,#090a0b,transparent 18%,transparent 82%,#090a0b),url('https://res.cloudinary.com/dvvuwigmy/image/upload/f_auto,q_auto,w_960,c_limit/v1796331728/IMG_3704_dkqgpd.jpg')}#talleres.wrc-pro{background-position:60% center;background-image:linear-gradient(90deg,#090a0be0,#090a0ba8),linear-gradient(0deg,#090a0b,transparent 18%,transparent 82%,#090a0b),url('https://res.cloudinary.com/dvvuwigmy/image/upload/f_auto,q_auto,w_960,c_limit/v1796331728/IMG_3706_wycvis.jpg')}}
+
+
+/* Animated editorial CTA — about WRC */
+#nosotros a.inline-link[href="/nosotros"]{position:relative;display:inline-flex;align-items:center;justify-content:space-between;gap:24px;padding:15px 20px;border:1px solid var(--orange);background:linear-gradient(110deg,rgba(255,90,10,.16),rgba(255,90,10,.035));color:#fff;overflow:hidden;isolation:isolate;transition:background .3s,transform .3s,box-shadow .3s;animation:wrcAboutPulse 3.8s ease-in-out infinite}
+#nosotros a.inline-link[href="/nosotros"]::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.14) 50%,transparent 75%);transform:translateX(-110%);animation:wrcAboutSweep 4.8s ease-in-out infinite;pointer-events:none}
+#nosotros a.inline-link[href="/nosotros"] span{display:inline-block;color:var(--orange);animation:wrcAboutArrow 2.4s ease-in-out infinite}
+#nosotros a.inline-link[href="/nosotros"]:hover,#nosotros a.inline-link[href="/nosotros"]:focus-visible{background:#ff5a0a;color:#101010;transform:translateY(-2px);box-shadow:0 8px 28px #ff5a0a44;animation:none}
+#nosotros a.inline-link[href="/nosotros"]:hover span,#nosotros a.inline-link[href="/nosotros"]:focus-visible span{color:inherit}
+#nosotros a.inline-link[href="/nosotros"]:focus-visible{outline:2px solid white;outline-offset:4px}
+@keyframes wrcAboutPulse{0%,100%{box-shadow:0 0 0 0 #ff5a0a00}50%{box-shadow:0 0 20px 1px #ff5a0a35}}
+@keyframes wrcAboutSweep{0%,60%{transform:translateX(-110%)}85%,100%{transform:translateX(110%)}}
+@keyframes wrcAboutArrow{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}
+@media(prefers-reduced-motion:reduce){#nosotros a.inline-link[href="/nosotros"],#nosotros a.inline-link[href="/nosotros"]::before,#nosotros a.inline-link[href="/nosotros"] span{animation:none;transition:none}}
